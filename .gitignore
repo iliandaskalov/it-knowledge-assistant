@@ -1,0 +1,17 @@
+# Secrets
+.env
+
+# Real company data never leaves this machine
+data/raw/
+data/sanitized/
+private/
+sanitize_report.csv
+
+# Local vector store (rebuild with ingest.py)
+chroma_db/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc

@@ -1,0 +1,22 @@
+[
+  {"question": "How was a TPM-related Microsoft sign-in failure (0x80090030) fixed?",
+   "expected": "10-02-2026-User_A_TPM_SignIn_Failure.md"},
+  {"question": "What do you do before clearing the TPM on a laptop?",
+   "expected": "10-02-2026-User_A_TPM_SignIn_Failure.md"},
+  {"question": "Why did a printer show offline when the PC was on the IoT Wi-Fi?",
+   "expected": "11-24-2026-Venue_2_Printer_Offline_IoT_WiFi.md"},
+  {"question": "How do you clear a stuck print queue?",
+   "expected": "11-24-2026-Venue_2_Printer_Offline_IoT_WiFi.md"},
+  {"question": "How was a HubSpot workflow that wouldn't enroll deals fixed?",
+   "expected": "10-12-2026-HubSpot_Deal_Workflow_Not_Enrolling.md"},
+  {"question": "What is the procedure for offboarding a mailbox before removing licenses?",
+   "expected": "10-26-2026-User_B_Offboarding_Mailbox.md"},
+  {"question": "A user opened a phishing attachment but did not enter a password. What did we check?",
+   "expected": "08-19-2026-Venue_3_Phishing_Investigation.md"},
+  {"question": "The conference room TV says No Signal when a laptop is plugged into the table HDMI. What fixed it?",
+   "expected": "09-04-2026-Conference_Room_Display_No_Signal.docx"},
+  {"question": "How do I reset a manager password on a Toast POS terminal?",
+   "expected": null},
+  {"question": "What is the guest Wi-Fi password at the corporate office?",
+   "expected": null}
+]

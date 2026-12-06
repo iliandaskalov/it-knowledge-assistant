@@ -1,5 +1,7 @@
 # IT Knowledge Assistant
 
+![tests](https://github.com/iliandaskalov/it-knowledge-assistant/actions/workflows/tests.yml/badge.svg)
+
 A retrieval-augmented assistant that answers IT troubleshooting questions from past incident write-ups. It indexes ticket close-out documents into a local vector store, retrieves the most relevant sections for a question, and has Claude answer **only** from those records, citing the document, date, and section for every fact. If the records don't cover a question, it says so instead of guessing.
 
 Built and evaluated against **240 sanitized IT write-ups** from a real multi-venue hospitality IT environment (Microsoft 365, Entra ID, Intune, Defender, Wazuh, HubSpot, Toast, and on-site hardware). Real documents never leave the author's machine; this repo ships with synthetic samples.
